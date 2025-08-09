@@ -9,7 +9,7 @@ html {
 }
 
 body{
-    font-family: "Roboto", sans-serif;
+    font-family: 'Ubuntu', sans-serif;
 }
 
 h1,h2,h3,h4,h5,h6, strong {
@@ -44,7 +44,6 @@ a {
     justify-content: space-between;
     padding: 1.5rem 0;
     background-color: white;
-    z-index: 999;
     box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
 }
 
@@ -103,7 +102,7 @@ nav ul li {
 }
 
 .foto-diri {
-    width: 75%;
+    width: 65%;
     margin-right: 7rem;
 }
 
@@ -121,7 +120,7 @@ nav ul li {
 #tentang {
     display: flex;             
     flex-direction: column;    
-    background-color: rgb(244, 244, 247);
+    background-color: rgb(247, 247, 247);
     padding: 4rem 10%;
     gap: 3rem;
 }
@@ -234,7 +233,7 @@ th {
 }
 
 .info {
-    text-align: center;
+    margin-left: 3rem;
     margin-bottom: 3rem;
 }
 
